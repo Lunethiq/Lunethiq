@@ -1,0 +1,15 @@
+{
+  "name": "Lunethiq",
+  "symbol": "LNTQ",
+  "description": "An independent digital token on Solana.",
+  "image": "https://ipfs.io/ipfs/图片CID",
+  "properties": {
+    "category": "image",
+    "files": [
+      {
+        "uri": "https://ipfs.io/ipfs/图片CID",
+        "type": "image/png"
+      }
+    ]
+  }
+}
